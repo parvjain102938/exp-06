@@ -1,0 +1,178 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f4f7;
+    color: #333333;
+}
+
+/* TITLE + TAGLINE */
+.title {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 32px;
+    color: #0f3557;
+}
+
+.tagline {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #555555;
+}
+
+/* NAVBAR */
+.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+    background-color: #0f3557;
+    text-align: center;
+}
+
+.navbar li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO IMAGE */
+.hero-wrapper {
+    text-align: center;
+    margin: 0;
+}
+
+.hero-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+/* GENERAL SECTION HEADINGS */
+h2 {
+    color: #0f3557;
+    margin-top: 25px;
+}
+
+/* PACKAGES TABLE */
+.packages-table {
+    width: 90%;
+    margin: 10px auto 20px auto;
+    background-color: white;
+    border-collapse: collapse;
+}
+
+.packages-table th {
+    background-color: #d9e2ec;
+}
+
+.packages-table th,
+.packages-table td {
+    text-align: left;
+}
+
+/* BOOKING FORM */
+.booking-form {
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+.booking-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.booking-form input[type="text"],
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+/* SIMPLE BUTTONS */
+.btn-primary {
+    padding: 8px 14px;
+    background-color: #0f8557;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 8px 14px;
+    background-color: #ffffff;
+    color: #0f3557;
+    border: 1px solid #0f3557;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* TIPS LIST */
+.tips-list {
+    width: 90%;
+    margin: 0 auto 20px auto;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+/* GALLERY */
+.gallery-table {
+    width: 90%;
+    margin: 0 auto 30px auto;
+    text-align: center;
+    background-color: white;
+    border: 1px solid #cccccc;
+}
+
+.gallery-img {
+    width: 100%;
+    max-width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.gallery-caption {
+    font-size: 13px;
+    color: #555555;
+}
+
+/* FOOTER TEXT */
+.footer-text {
+    text-align: center;
+    background-color: #0f3557;
+    color: white;
+    padding: 10px;
+    margin: 0;
+    font-size: 13px;
+}
+
+/* SMALL RESPONSIVE TWEAK */
+@media (max-width: 768px) {
+    .navbar li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .gallery-table,
+    .packages-table {
+        width: 95%;
+    }
+}

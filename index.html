@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skyline Travels - Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">Skyline Travels</h1>
+<p class="tagline">Your Gateway to the World</p>
+
+<ul class="navbar">
+    <li><a href="#packages">Tour Packages</a></li>
+    <li><a href="#booking">Booking</a></li>
+    <li><a href="#tips">Travel Tips</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+</ul>
+
+<p class="hero-wrapper">
+    <img src="travel-dest.jpg" alt="Travel Destinations" class="hero-img">
+</p>
+
+<h2 id="packages">Our Tour Packages</h2>
+<p>We offer a variety of domestic and international tour packages.</p>
+
+<table class="packages-table" border="1" cellpadding="8">
+    <tr>
+        <th>Package Name</th>
+        <th>Duration</th>
+        <th>Price (Approx.)</th>
+        <th>Highlights</th>
+    </tr>
+    <tr>
+        <td>Himalayan Escape</td>
+        <td>5 Days / 4 Nights</td>
+        <td>₹25,000</td>
+        <td>Hill stations, trekking, local culture</td>
+    </tr>
+    <tr>
+        <td>Goa Beach Holiday</td>
+        <td>4 Days / 3 Nights</td>
+        <td>₹18,000</td>
+        <td>Beaches, water sports, nightlife</td>
+    </tr>
+    <tr>
+        <td>European Highlights</td>
+        <td>10 Days / 9 Nights</td>
+        <td>₹1,50,000</td>
+        <td>Cities, museums, guided tours</td>
+    </tr>
+</table>
+
+<!-- BOOKING SECTION -->
+<h2 id="booking">Book Your Trip</h2>
+<p>Fill this form to request a booking. Our team will contact you with details.</p>
+
+<form class="booking-form">
+    <label>Full Name:
+        <input type="text" name="fullname">
+    </label>
+
+    <label>Email:
+        <input type="text" name="email">
+    </label>
+
+    <label>Phone Number:
+        <input type="text" name="phone">
+    </label>
+
+    <label>Preferred Destination:
+        <select name="destination">
+            <option>Himalayan Escape</option>
+            <option>Goa Beach Holiday</option>
+            <option>European Highlights</option>
+            <option>Other (Custom)</option>
+        </select>
+    </label>
+
+    <label>Travel Date:
+        <input type="text" name="date" placeholder="DD/MM/YYYY">
+    </label>
+
+    <label>Number of Travelers:
+        <input type="text" name="travelers">
+    </label>
+
+    <p>Type of Tour:</p>
+    <label>
+        <input type="radio" name="tourtype" value="domestic"> Domestic
+    </label>
+    <label>
+        <input type="radio" name="tourtype" value="international"> International
+    </label>
+
+    <label>Additional Requirements:
+        <textarea rows="3" cols="30" name="requirements"></textarea>
+    </label>
+
+    <p>
+        <input type="submit" value="Submit Booking" class="btn-primary">
+        <input type="reset" value="Reset" class="btn-secondary">
+    </p>
+</form>
+
+<!-- TRAVEL TIPS SECTION -->
+<h2 id="tips">Travel Tips</h2>
+
+<ul class="tips-list">
+    <li><b>Pack Light:</b> Carry only what you need to make your journey comfortable.</li>
+    <li><b>Keep Documents Safe:</b> Always keep a copy of your ID and tickets.</li>
+    <li><b>Stay Hydrated:</b> Drink enough water, especially on long journeys.</li>
+    <li><b>Check Weather:</b> Look up the weather of your destination before packing.</li>
+    <li><b>Local Etiquette:</b> Read basic rules and customs of the place you are visiting.</li>
+</ul>
+
+<!-- GALLERY SECTION -->
+<h2 id="gallery">Travel Destinations Gallery</h2>
+<p>Some of our popular destinations:</p>
+
+<table class="gallery-table" cellpadding="8">
+    <tr>
+        <td>
+            <img src="destination1.jpg" alt="Mountain Destination" class="gallery-img"><br>
+            <p class="gallery-caption">Himalayan Mountains</p>
+        </td>
+        <td>
+            <img src="destination2.jpg" alt="Beach Destination" class="gallery-img"><br>
+            <p class="gallery-caption">Goa Beaches</p>
+        </td>
+        <td>
+            <img src="destination3.jpg" alt="City Destination" class="gallery-img"><br>
+            <p class="gallery-caption">European City Tour</p>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src="destination4.jpg" alt="Desert Destination" class="gallery-img"><br>
+            <p class="gallery-caption">Desert Safari</p>
+        </td>
+        <td>
+            <img src="destination5.jpg" alt="Forest Destination" class="gallery-img"><br>
+            <p class="gallery-caption">Rainforest Retreat</p>
+        </td>
+        <td>
+            <img src="destination6.jpg" alt="Lake Destination" class="gallery-img"><br>
+            <p class="gallery-caption">Lake View Resort</p>
+        </td>
+    </tr>
+</table>
+
+<!-- FOOTER (just text, no special tag) -->
+<p class="footer-text">© 2025 Skyline Travels · All Rights Reserved</p>
+
+</body>
+</html>
